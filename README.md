@@ -54,24 +54,36 @@
 I am a **Software Engineer and AI-driven scientific researcher** based in Napoli, Italy.
 
 I build software where ideas move through the complete engineering cycle:
+
 research → design → prototype → implementation → testing → validation → documentation → release
+
 My work sits at the intersection of:
+
 • High-Performance Scientific Computing (C++ & JAX/XLA) — zero-allocation numerical algorithms, compensated floating-point arithmetic, fast spectral/FFT transforms, and hardware-accelerated simulation
+
 • Numerical Analysis & Approximation Theory — multivariate polynomial interpolation, nontensorial cubature (2D/3D Padua points), special functions (hyp2f1), and high-precision validation
+
 • Quantum Simulation & Error Mitigation — statevector/MPS engines, VQE, ZNE, and NISQ circuit workflows (Dense-Evolution)
-• Online Learning & Runtime Shields — single-sample streaming ML, drift/anomaly detection, and real-time safety guards (Dense-Armor)
+
+• Low-Level Learning toolkit  — Composable, low-level primitives for real-time signal processing, physical sensor protection (Dense-Armor)
+
 • Neuro-Symbolic Ontologies & Causal Graphs — online graph topology learning (AdaCGP), spectral wavelets, root-cause analysis, and hash-chained execution provenance
-• Real-Time Audio & Vision DSP — differentiable acoustic filters, phase vocoders, optical flow, and streaming video/sensor stabilization (D-Avatar)
+
 • Quantitative Finance & Operational Risk — SEC Rule 15c3-5 pre-trade controls, tamper-evident decision logs, and streaming time-series models
+
 • Verifiable AI & Retrieval Pipelines — local hybrid RAG and reproducible, script-grounded research workflows (local-quantum-rag)
 
 The goal is not simply to write experimental code, but to turn mathematical and scientific ideas into **tested, reproducible and maintainable software**.
 
 I am the author of two open-source Python libraries and several research systems:
 [`dense-evolution`](https://pypi.org/project/dense-evolution/), a JAX/XLA statevector simulator for NISQ circuits, VQE and QML;
+
 [`dense-armor`](https://github.com/tatopenn-cell/Dense-Armor), low-level primitives for real-time signal processing, physical sensor protection, and continuous learning. Run in microseconds on raw streams across online, deep, and batch ML—with native guards for robotics, audio, vision, and tamper-evident finance;
+
 [`Dense-Evolution-Discovery`](https://github.com/tatopenn-cell/Dense-Evolution-Discovery), the research lab where every claim is a script run and checked before it is written up;
+
 [`local-quantum-rag`](https://github.com/tatopenn-cell/local-quantum-rag), the local hybrid RAG that grounds the research in the actual PDFs.
+
 Both published packages are developed as real software projects, with automated testing, CI, documentation and public releases.
 
 ---
