@@ -65,7 +65,7 @@ My work sits at the intersection of:
 
 • Quantum Simulation & Error Mitigation — statevector/MPS engines, VQE, ZNE, and NISQ circuit workflows (Dense-Evolution)
 
-• Low-Level Learning toolkit  — Composable, low-level primitives for real-time signal processing, physical sensor protection (Dense-Armor)
+• low-level primitives for real-time signal processing, physical sensor protection (Dense-Armor)
 
 • Neuro-Symbolic Ontologies & Causal Graphs — online graph topology learning (AdaCGP), spectral wavelets, root-cause analysis, and hash-chained execution provenance
 
